@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cmd /c \"npm create vite@latest . -- --template react\")",
+      "Bash(cmd /c \"cd /d c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL && npm create vite@latest temp_vite -- --template react -y\")",
+      "Bash(cmd /c \"mkdir c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL\\\\src\")",
+      "Bash(cmd /c \"dir /s /b c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL\")",
+      "Bash(cmd /c \"cd /d c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL && npm install\")",
+      "Bash(powershell -Command \"cd 'c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL'; npm install 2>&1\":*)",
+      "Bash(powershell -Command:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(cmd /c \"echo y | plink -ssh testfos@192.168.219.111 -pw testfos -batch \"\"echo connected && uname -a\"\"\")",
+      "Bash(cmd /c \"cd /d c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL && \"\"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\"\" run dev\")",
+      "Bash(\"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\" run dev --prefix \"c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL\")",
+      "Bash(cmd /c \"echo y | plink -ssh testfos@192.168.219.111 -pw testfos -batch \"\"cd ~/lga_control && ls -la 2>/dev/null || echo ''Directory not found''\"\"\")",
+      "Bash(cmd /c \"ssh testfos@192.168.219.111 -o StrictHostKeyChecking=no \"\"ls -la ~/lga_control 2>/dev/null || echo DIR_NOT_FOUND\"\"\")",
+      "Bash(cmd /c \"echo y | plink -ssh testfos@192.168.219.111 -pw testfos \"\"ls -la ~/lga_control 2>/dev/null || echo DIR_NOT_FOUND\"\"\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"plink -ssh testfos@192.168.219.111 -pw testfos -batch ''echo CONNECTED && ls -la ~/lga_control 2>/dev/null || echo DIR_NOT_FOUND''\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \"echo ''y'' | plink -ssh testfos@192.168.219.111 -pw testfos ''echo CONNECTED''\")",
+      "Bash(cmd /c \"plink -ssh testfos@192.168.219.111 -pw testfos -batch -no-antispoof \"\"mkdir -p ~/lga_control && cd ~/lga_control && which node && node --version\"\"\")",
+      "Bash(plink:*)",
+      "Bash(cmd /c \"pscp -pw testfos -batch c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL\\\\setup_server.sh testfos@192.168.219.111:~/setup_server.sh\")",
+      "Bash(pscp:*)",
+      "Bash(cmd /c \"scp -o StrictHostKeyChecking=no c:\\\\WORK\\\\DEV_APP\\\\LGA_CONTROL\\\\setup_server.sh testfos@192.168.219.111:~/setup_server.sh\":*)",
+      "Bash(ssh -o StrictHostKeyChecking=no testfos@192.168.219.111 \"cat > ~/setup_server.sh && chmod +x ~/setup_server.sh && bash ~/setup_server.sh\")",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
